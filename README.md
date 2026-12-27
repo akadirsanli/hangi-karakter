@@ -6,13 +6,15 @@ Türkçe, tek HTML dosyasından oluşan etkileşimli kişilik testi. Telefona uy
 
 ## İçinde ne var?
 
-- **Detaylı test:** 214 soru, beş sonuç: 16 tip (A / T ayrımıyla), Enneagram, Beş Büyük, bağlanma biçimi ve değerler. Her bölüm bitince sonucu görünür, ara verilebilir.
+- **Detaylı test:** 214 soru, beş sonuç: 16 tip (A / T ayrımıyla), Enneagram, Beş Büyük, bağlanma biçimi ve değerler. Yanıt, yüzü ölçekte sürükleyerek ya da dokunarak verilir; yandaki karakter yanıtladıkça belirir.
 - **Hızlı test:** 56 soru, üç sonuç. Yanıtlar detaylı testte de geçerlidir.
-- **Soru açıklamaları:** Her cümlenin ne sorduğu ve örnek yanıtlar.
-- **Müzik:** Ses dosyası yoktur; tarayıcıda anlık üretilir. Sayfaya, tıklamalara ve testte beliren karaktere göre değişir.
-- **Karakterler:** 16 tipin yedi adımlık anlatımı; kurgu karakterler ve ünlüler.
-- **Arkadaşlık, Date, Sohbet:** Kim kiminle anlaşır, nedenleri ve konuşmaları.
-- **Analiz:** Tiplerin yaygınlığı, testlerin bilimsel gücü, uyum istatistikleri.
+- **Kişilik raporu:** Beş Büyük puanlarının iş, ilişki, zor gün, arkadaşlık ve öğrenmede ne anlama geldiği, dayandığı araştırmalarla. Yanıtların tutarlılığı ve puan aralıkları da gösterilir.
+- **Karakterler:** 16 tipin dokuz adımlık anlatımı: günlük hayattan örnekler, zihin yapısı, benzeyen kişiler, güçlü ve zor yanlar.
+- **Arkadaşlık ve Date:** Kim kiminle anlaşır ve neden.
+- **Bilim:** Önce tahmin et soruları, dört mini deney (balon, yüz altın, renk tuzağı, iki daire) ve bağlantılı araştırma kütüphanesi.
+- **Analiz:** Tiplerin yaygınlığı, ünlüler ve kurgu karakterler, uyum istatistikleri.
+- **Müzik:** Ses dosyası yoktur; tarayıcıda anlık üretilir, tıklamalara göre değişir.
+- **Sağ tık menüsü:** Kopyalama, tip kısayolları, müzik, açık ve koyu renkler. Shift ile sağ tık tarayıcının kendi menüsünü açar.
 
 ## Kendi bilgisayarında açmak
 
@@ -20,8 +22,9 @@ Türkçe, tek HTML dosyasından oluşan etkileşimli kişilik testi. Telefona uy
 
 ## Kaynaklar ve notlar
 
+- Araştırmaların tam listesi ve bağlantıları sitenin Bilim sayfasındadır. Sayılar makale özetlerinden ve onları aktaran kaynaklardan alındı.
 - Beş Büyük maddeleri: International Personality Item Pool (kamu malı). Türkçe çeviri bu uygulama için yapıldı, ayrıca sınanmadı.
 - Öteki test cümleleri bu uygulama için yazıldı; 16Personalities veya bir Enneagram kuruluşuyla bağlantısı yoktur.
 - Ünlülerin tipleri yorumdur, kendi test sonuçları değildir.
 - Sonuçlar tanı değildir.
-- Yazı tipleri: Paytone One ve Figtree (SIL Open Font License 1.1).
+- Yazı tipleri: Parkinsans ve Onest (SIL Open Font License 1.1).
