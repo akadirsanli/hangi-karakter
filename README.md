@@ -6,7 +6,8 @@
 
 ## İçinde ne var?
 
-- **Test:** 24 cümlelik tip testi ve 27 cümlelik Enneagram testi. Yanıtladıkça karakter belirir.
+- **Tam test:** 60 cümlelik, 7'li ölçekli tip testi (A / T ayrımıyla) ve 72 ikili seçimlik Enneagram testi.
+- **Hızlı test:** 24 cümlelik tip testi ve 27 cümlelik Enneagram testi. İki yolda da yanıtladıkça karakter belirir.
 - **Karakterler:** 16 tipin her biri altı adımda anlatılır: kim, ne der, güçlü ve zor yanları, neden böyle, arkadaşları, date.
 - **Arkadaşlık:** Kim kiminle arkadaş olur haritası, grup uyumu, hazır ekipler ve grup sohbeti.
 - **Date:** Kim kimle olmalı sıralaması ve nedenleri; cinsiyet, yaş ve Enneagram'a göre değişir.
@@ -20,6 +21,6 @@ Test yanıtların yalnız kendi tarayıcında saklanır, hiçbir yere gönderilm
 
 ## Notlar
 
-Puanlar ve yorumlar eğlence içindir, bilimsel bir ölçüm değildir.
+Puanlar ve yorumlar eğlence içindir, bilimsel bir ölçüm değildir. Test cümleleri bu uygulama için yazılmıştır; 16Personalities veya bir Enneagram kuruluşuyla bağlantısı yoktur.
 
 Yazı tipleri: Paytone One ve Figtree (SIL Open Font License 1.1).
